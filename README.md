@@ -3,7 +3,7 @@
 <div align="center">
   <h3>
     🚀 Live Demo:
-    <a href= "https://kishan90909.github.io/Tic-Toc-Toe-Game/">
+    <a href= "https://kishan90909.github.io/Tic-Toc-Toe-Game/" target="_blank">
       Play Game Here
     </a>
   </h3>
